@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rodrigo Duran - Designer & Developer</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#111;color:#fff}
+header{position:fixed;top:0;left:0;width:100%;padding:20px 30px;display:flex;justify-content:space-between;align-items:center;background:rgba(0,0,0,.85);z-index:1000}
+.logo{font-size:24px;font-weight:bold;letter-spacing:2px}
+.menu-btn{background:#808000;color:#fff;border:none;width:52px;height:52px;border-radius:50%;font-size:26px;cursor:pointer}
+nav{display:none;position:absolute;top:82px;right:30px;background:#fff;border-radius:16px;padding:20px;min-width:220px}
+nav.open{display:block}
+nav a{display:block;color:#111;text-decoration:none;padding:12px;font-weight:bold}
+nav a:hover{color:#808000}
+section{min-height:100vh;padding:120px 8%;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(50px);transition:all 3s ease}
+section.show{opacity:1;transform:translateY(0)}
+.hero{background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://img.freepik.com/vetores-premium/homem-sentado-no-escritorio-com-computador-e-trabalhando-a-partir-de-visao-noturna-ilustracao-vetorial-homem-sentado_912214-74846.jpg?w=2000') center/cover}
+.hero h1{font-size:64px;line-height:1}
+.hero p{font-size:24px;margin-top:20px;color: black;}
+.olive{background:#556b2f}
+.blue{background:#2f4f5f}
+.gray{background:#e8e8e8;color:#111}
+.white{background:#fff;color:#111}
+.black{background:#111}
+h2{font-size:46px;margin-bottom:28px}
+p,li{font-size:20px;line-height:1.7}
+ul{list-style:none}
+li{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.gray li,.white li{border-color:#ccc}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:35px}
+.card{background:rgba(255,255,255,.12);padding:24px;border-radius:20px}
+.card img{width:100%;height:220px;object-fit:cover;border-radius:16px;margin-bottom:18px}
+.card img{
+  transition:transform .5s ease, opacity .5s ease;
+}
+
+.card img:hover{
+  transform:scale(1.1);
+  opacity:0.6;
+}
+.btn{display:inline-block;margin-top:30px;background:#808000;color:#fff;padding:16px 28px;border-radius:40px;text-decoration:none;font-weight:bold;width:max-content}
+@media(max-width:768px){.hero h1{font-size:42px}h2{font-size:34px}section{padding:110px 24px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">RODRIGO DURAN</div>
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  <nav id="menu">
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#languages">Languages</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Rodrigo Duran</h1>
+  <p>Product Designer | Graphic Designer | Web Designer | Web Developer</p>
+  <a class="btn" href="#about">Discover My Work</a>
+</section>
+
+<section class="olive" id="about">
+  <h2>About Me</h2>
+  <p>I am a Product Designer, Graphic Designer, Web Designer and Web Developer. I am an IT professional and a programmer. I love design, I love technology and I love programming languages. I am fluent in English, curious, and I constantly keep myself updated on new technologies. I am a designer who is always tuned in to new trends in design, fashion design and product design. I have knowledge of object-oriented programming, programming logic, semiotics, color psychology, user experience, and more.</p>
+  <div class="grid">
+    <div class="card"><img src="https://images.unsplash.com/photo-1509343256512-d77a5cb3791b?w=900"><h3>Creative Office</h3><p>Design, technology and ideas working together.</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=900"><h3>Technology</h3><p>Programming, innovation and digital experiences.</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=900"><h3>Graphic Design</h3><p>Color, typography, composition and visual identity.</p></div>
+  </div>
+</section>
+
+<section class="blue" id="experience">
+  <h2>Professional Experience</h2>
+  <p><strong>Self-Employed Professional - Designer and Web Developer</strong></p>
+  <p>I work as a self-employed professional with a vast and strong portfolio. I have developed 3D projects and renderings, fashion collections, bracelets, accessories, watches, clothing, digital design and user interface design. I have a vast portfolio in all of these areas, including many projects that I have programmed and developed as personal projects and professional projects.</p>
+  <div class="grid">
+    <div class="card"><img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=900"><h3>Fashion & Accessories</h3><p>Bracelets, watches, clothing and fashion collections.</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=900"><h3>Accessories Design</h3><p>Product design with detail, form and identity.</p></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=900"><h3>Digital Design</h3><p>Interfaces, websites and user experience.</p></div>
+  </div>
+</section>
+
+<section class="gray" id="skills">
+  <h2>Skills</h2>
+  <ul>
+    <li>Java, JavaScript, HTML, CSS, Python</li>
+    <li>Product Design and Physical Product Design</li>
+    <li>Accessories Design and Fashion Design</li>
+    <li>Digital Design, Web Design and Graphic Design</li>
+    <li>User Interface Design (UI) and User Experience (UX)</li>
+    <li>3D Design and Rendering</li>
+    <li>Object-Oriented Programming and Programming Logic</li>
+    <li>Semiotics and Color Psychology</li>
+  </ul>
+</section>
+
+<section class="white" id="education">
+  <h2>Education</h2>
+  <ul>
+    <li><strong>Product Design</strong> - Universidade Unicesumar</li>
+    <li><strong>Software Engineering</strong> - Universidade Unicesumar</li>
+  </ul>
+</section>
+
+<section class="olive" id="languages">
+  <h2>Languages</h2>
+  <ul>
+    <li>Portuguese</li>
+    <li>English - Fluent</li>
+    <li>Spanish</li>
+    <li>Italian</li>
+    <li>French</li>
+  </ul>
+</section>
+
+<section class="black" id="contact">
+  <h2>Contact</h2>
+  <p>Portfolio: Behance</p>
+  <a class="btn" href="https://www.behance.net/gallery/244279185/Portfolio-Rodrigo-Duran" target="_blank">View My Behance</a>
+   <p>Portfolio: Web sites</p>
+  <a class="btn" href="https://rodriggo391.github.io/site-restaurante" target="_blank">Italian restaurant Web site</a>
+
+   <a class="btn" href="https://rodriggo391.github.io/site.responsivo" target="_blank">Game Web site</a>
+  <p style="margin-top:30px">Email: rodriggo.duran.88@gmail.com
+</section>
+
+<script>
+function toggleMenu(){
+  document.getElementById('menu').classList.toggle('open');
+}
+document.querySelectorAll('nav a').forEach(function(link){
+  link.addEventListener('click',function(){
+    document.getElementById('menu').classList.remove('open');
+  });
+});
+const sections=document.querySelectorAll('section');
+const observer=new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(entry.isIntersecting){entry.target.classList.add('show');}
+  });
+},{threshold:0.2});
+sections.forEach(function(section){observer.observe(section);});
+</script>
+
+</body>
+</html>
